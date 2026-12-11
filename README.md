@@ -1,47 +1,61 @@
-# Leonardo Conde
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Leonardo Conde — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</div>
 
-**Full-Stack Developer** · Computer Engineering Student (UMC) · Caracas, Venezuela
+<br />
 
-I build production web applications, REST APIs, and internal management systems with **Python (FastAPI, Django, Flask)**, **JavaScript / TypeScript (Node.js, React)**, and relational/NoSQL databases (**PostgreSQL, MySQL, MongoDB**). Focused on clean architecture, security by design, process automation, and maintainable code.
+<p align="center">
+  <a href="https://github.com/XorDu/fundacredesa-bienes-nacionales">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-bienes-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-bienes-light.svg" />
+      <img alt="fundacredesa-bienes-nacionales" src="./assets/card-bienes-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/XorDu/citasmedicas_fundacredesa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-citas-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-citas-light.svg" />
+      <img alt="citasmedicas_fundacredesa" src="./assets/card-citas-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://github.com/XorDu/antigravity-ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-ai-light.svg" />
+      <img alt="antigravity-ai" src="./assets/card-ai-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/XorDu/Easy-Stock-Control">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-stock-light.svg" />
+      <img alt="Easy-Stock-Control" src="./assets/card-stock-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
----
+<br />
 
-### Selected Projects
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" />
+    <img alt="Experience and Engineering Stack" src="./assets/timeline-dark.svg" width="100%" />
+  </picture>
+</div>
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| [**fundacredesa-bienes-nacionales**](https://github.com/XorDu/fundacredesa-bienes-nacionales) | `FastAPI` `SQLite WAL` `Three.js` `Pytest` | Institutional national asset control system (SUDEBIP) with JWT revocation, RBAC, 4-step HMAC-SHA256 transfer signatures, 3D digital twin, and CI security tests. |
-| [**citasmedicas_fundacredesa**](https://github.com/XorDu/citasmedicas_fundacredesa) | `Flask` `SQLAlchemy` `Bootstrap` `PDF` | Medical appointment scheduling and clinical history platform with role-based permissions, specialty calendar, and automated PDF clinical reports. |
-| [**antigravity-ai**](https://github.com/XorDu/antigravity-ai) | `Next.js` `TypeScript` `Express` `WebSockets` | Hybrid full-stack AI inference platform connecting a Next.js web client and Express API gateway to a local GPU WebSocket worker. |
-| [**Easy-Stock-Control**](https://github.com/XorDu/Easy-Stock-Control) | `Node.js` `Express` `MySQL` `JavaScript` | Inventory and lot-tracking control system with relational schema, automated batch deduction, and expiration alerts. |
+<br />
 
----
-
-### Core Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Backend** | Python, FastAPI, Django, Flask, Node.js, Express, REST APIs, JWT / RBAC |
-| **Frontend** | JavaScript (ES6+), TypeScript, React, Next.js, HTML5, CSS3, Bootstrap, Three.js |
-| **Databases** | PostgreSQL, MySQL, SQLite, MongoDB |
-| **Systems & Tooling** | Linux, Git, GitHub Actions, Docker, Networking, C# (.NET), C++ |
-
----
-
-### Experience
-
-- **Full-Stack Developer — FUNDACREDESA** *(2025 – 2026)*  
-  Built and maintained internal production web systems: medical appointments & clinical history platform, national asset control & transfer workflow, access control, and institutional web portal.
-- **Frontend Lead & AI Web Developer — Samsung Innovation Campus** *(2025)*  
-  Led the frontend team and integrated AI models into Python (Flask / Django) web applications consuming REST APIs.
-- **Full-Stack Web Developer — Universidad Marítima del Caribe (UMC)** *(2021 – Present)*  
-  Developed responsive full-stack web applications and REST APIs with JavaScript, Node.js, Python, and PostgreSQL / MySQL.
-- **Technical Support & Developer — MICEVEN (Harinas Kaly)** *(2022)*  
-  Developed an internal inventory control system and provided L1/L2 support for Linux/Windows servers and networks.
-
----
-
-### Contact
-
-- **Email:** [leonardocaribe321@gmail.com](mailto:leonardocaribe321@gmail.com)
-- **GitHub:** [github.com/XorDu](https://github.com/XorDu)
+<p align="center">
+  <a href="mailto:leonardocaribe321@gmail.com"><code>leonardocaribe321@gmail.com</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/XorDu"><code>github.com/XorDu</code></a>
+  &nbsp;&middot;&nbsp;
+  <code>Caracas, Venezuela</code>
+</p>
