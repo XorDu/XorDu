@@ -1,0 +1,48 @@
+name: Validate Profile Assets
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate SVG XML, asset links, and zero emojis
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+          import xml.etree.ElementTree as ET
+
+          root = pathlib.Path(".")
+          svg_files = sorted((root / "assets").glob("*.svg"))
+          assert svg_files, "No SVG files found in assets/"
+          for svg in svg_files:
+              ET.parse(svg)
+              print(f"XML OK: {svg}")
+
+          readme = (root / "README.md").read_text(encoding="utf-8")
+          refs = set(re.findall(r"\./assets/[A-Za-z0-9_.\-]+\.svg", readme))
+          assert refs, "No ./assets/*.svg references found in README.md"
+          for ref in sorted(refs):
+              target = root / ref.lstrip("./")
+              assert target.is_file(), f"Missing referenced asset: {ref}"
+              print(f"REF OK: {ref}")
+
+          emoji_re = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+          assert not emoji_re.search(readme), "Emoji detected in README.md"
+          print("Zero emojis verified.")
+          PY
